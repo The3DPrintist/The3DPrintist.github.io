@@ -2,10 +2,7 @@ html {
     scroll-behavior: smooth;
     padding: 0;
     margin: 0;
-    background-color:#252525;
-
-    background-image: url("bgdots2.png");
-    background-repeat: repeat;
+    background-color:#121212;
 }
 
 body{
@@ -324,6 +321,23 @@ select{
     margin: 25%;
     margin-top: 16px;
     margin-bottom: 16px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+
+    width: 200%;
+    height: 200%;
+
+    background-image:
+        linear-gradient(to right, transparent 1px, #211f11 2px, transparent 3px),
+        linear-gradient(to bottom, transparent 1px, #211f11 2px, transparent 3px);
+    background-size: 32px 32px;
+    transform: scale(2, 1) rotate(-25deg) translate(0%, -50%);
 }
 
 @media (max-aspect-ratio: 0.7) {
