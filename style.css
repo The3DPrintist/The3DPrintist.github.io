@@ -334,8 +334,8 @@ body::before {
     height: 200%;
 
     background-image:
-        linear-gradient(to right, transparent 1px, #211f11 2px, transparent 3px),
-        linear-gradient(to bottom, transparent 1px, #211f11 2px, transparent 3px);
+        linear-gradient(to right, transparent 1px, #252112 2px, transparent 3px),
+        linear-gradient(to bottom, transparent 1px, #252112 2px, transparent 3px);
     background-size: 32px 32px;
     transform: scale(2, 1) rotate(-25deg) translate(0%, -50%);
 }
