@@ -22,8 +22,8 @@ body{
 *
 {
 	font-family: 'Inter';
-	font-weight: 250;
-	font-size: 1em;
+	font-weight: 400;
+	font-size: 1rem;
 	line-height: 1.25em;
     color: #F9F7ED;
 }
@@ -66,8 +66,8 @@ label{
   background: transparent;
   color: #F9F7ED;
   border: 2px solid #F9F7ED;
-  border-radius: 10px;
-  padding: 15px 20px;
+  border-radius: 6px;
+  padding: 8px 15px;
   font-size: 1rem;
   text-decoration: none;
   display: inline-block;
@@ -91,8 +91,8 @@ label{
     background: transparent;
     color: #F9F7ED;
     border: 2px solid #f9a434;
-    border-radius: 10px;
-    padding: 15px 20px;
+    border-radius: 6px;
+    padding: 8px 15px;
     font-size: 1rem;
     text-decoration: none;
     display: inline-block;
@@ -116,7 +116,7 @@ label{
   background: transparent;
   color: #F9F7ED;
   border: 0px solid #F9F7ED;
-  border-radius: 10px;
+  border-radius: 6px;
   padding: 0.25rem;
   font-size: 1rem;
   text-decoration: none;
@@ -326,7 +326,34 @@ select{
     margin-bottom: 16px;
 }
 
-@media (max-aspect-ratio: 0.9) {
+@media (max-aspect-ratio: 0.7) {
+
+    *
+    {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    .butn{
+        font-size: 1.5rem;
+    }
+
+    .butnhl {
+        font-size: 1.5rem;
+    }
+
+    .butnimg img {
+        width: 3rem;
+        height: 3rem;
+    }
+
     .section{
         margin: 5%;
         margin-top: 16px;
@@ -363,9 +390,5 @@ select{
         margin-bottom: 16px;
     }
 
-    *
-    {
-        font-size: larger;
-    }
 
 }

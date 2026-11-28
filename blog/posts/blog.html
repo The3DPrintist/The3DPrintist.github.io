@@ -13,27 +13,25 @@
     
         <div class="flexsection" style="flex: 1; text-align: left;">
             <p>
-            During the development of Diora, I wanted a devlog that I could use to make updates and document specific Diora-related systems like the rendering engine, art, and design.
-            Unfortunately, all of my websites are currently made without a framework, and static (no backend or server). Which is great because hosting in this way (with github pages) is free!
-            I needed a blog system that would work statically with just javascript.
+                During the development of Diora, I wanted a devlog that I could use to make updates and document specific Diora-related systems like the rendering engine, art, and design.
+                Unfortunately, all of my websites are currently made without a framework, and static (no backend or server). Which is great because hosting in this way (with github pages) is free!
+                I needed a blog system that would work statically with just javascript.
+                I was inspired by Rae's blog posts (on rae.wtf) to replicate that system and put it here as well, with some much needed upgrades.
             </p>
         </div>
     
     </div>
 
     <div class ="flexbox">
-    
-        <div class="flexsection" style="flex: 1; text-align: left;">
+
+        <div class="flexsection" style="flex: 2; text-align: left;">
             <p>
-                I was inspired by Rae's blog posts (on rae.wtf) to replicate that system and put it here as well, with some much needed upgrades.
-            </p>
-            <p>
-                It is pretty bare bones but is very easy to manage, and quite capable.
-                The entire system works around a json file, describing all published posts, and a corresponding html file for each post's content.
+                Javascript loads the html file corresponding to the current post into the page on load.
             </p>
         </div>
 
-        <div class="flexsection" style="flex: 1; text-align: left;">
+
+        <div class="flexsection" style="flex: 3; text-align: left;">
             <img class="imgshadow" src="assets/blog/bloghtml.png" style="width: 100%;">
         </div>
     
@@ -43,12 +41,28 @@
     
         <div class="flexsection" style="flex: 1; text-align: left;">
             <p>
-                The json file is useful, as we can use it to populate a list of all posts on the home page and blog page when no post value is in the URL.
+                It is pretty bare bones but is very easy to manage, and quite capable.
+                The posts are defined via a json file, and a corresponding html file for each post's content.
+                The json file is convenient, as we can use it to populate a list of all posts on the home page and blog page when no post value is in the URL.
                 This is great as it lets me make changes and have the various pages update as if it were a more sophisticated server, just by updating the json file.
             </p>
             <img class="imgshadow" src="assets/blog/blogjson.png" style="width: 100%;">
         </div>
 
+    </div>
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                By supplying a 'link' value, the post is instead links to another website or page instead of a full post, useful for quick updates and stuff.
+            </p>
+        </div>
+
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <img class="imgshadow" src="assets/blog/blogexternal.png" style="width: 100%;">
+        </div>
+    
     </div>
 
     <div class ="flexbox">

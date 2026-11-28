@@ -63,7 +63,7 @@ function populateBlogList(){
 
         for (const key in posts){
             let post = posts[key];
-            let card = createPostCard(post);
+            let card = createLargePostCard(post);
             postRow.append(card);
 
             postRow = document.createElement("div");
