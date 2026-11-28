@@ -1,0 +1,318 @@
+<div>
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                I've been hankering for a really nice quality DSLR for a while now.
+                To keep myself from splurging for a full-frame DSLR that I'll realistically only use when I go outside once a year, I thought I could find an alterative that would cover me for a while.
+                I had already seen some really cool options like the <a href="https://www.kevsrobots.com/blog/pikon2.html">PIKON II</a>, and <a href="https://camerahacksbymalcolmjay.com/">camerahacks</a> by malcolm-jay, which I saw at Opensauce 2026.
+            </p>
+
+            <p>
+                These projects are great but have their drawbacks, and plus, I didn't make them!
+                I made a mental list of requirements that helped me make something pretty similar to the PIKON project.
+            </p>
+
+            <p>The camera should:</p>
+            <ul>
+                <li>Be in color</li>
+                <li>Be affordable & repairable</li>
+                <li>Made using off the shelf parts, (I'm not smart enough to interface with a sensor)</li>
+                <li>Be easy to use, via a GUI</li>
+                <li>Low pressure, (not quite a DSLR)</li>
+                <li>Have a physical shutter button</li>
+                <li>Be 'stylish'</li>
+            </ul>
+        </div>
+    
+    </div>
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                I based my early work heavily on the parts used in the PIKON project, primarily the Rapsbery PI, Raspberry PI HQ Camera Module, and A 3.5" TFT display.
+                I had a Raspberry PI 3B laying around from a previous project, so I was able to use that.
+                I also picked up some various other peices that I wanted to use, fans, low profile m2.5 screws, USB right angle adapters, right angle Micro USB breakout, cold shoe mounts, and ribbon cables.
+            </p>
+            <p>
+                Using Solidworks, I modeled the individual pieces, and imported them into blender, allowing me to make quick edits and visualize the options for the layout of pieces inside of the housing.
+            </p>
+        </div>
+
+    </div>
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <img class="imgshadow" src="assets/camera/layout.png" style="width: 100%;">
+        </div>
+
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <img class="imgshadow" src="assets/camera/earlycase.png" style="width: 100%;">
+        </div>
+    
+    </div>
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 3; text-align: left;">
+            <p>
+                I knew I wanted it to be stylish, so I thought it would be cool to imagine what everyone's favorite swedish design company, Teenage Engineering, would do when designing a weird niche digital camera.
+                I tried to adhere to the design language of the EP line products, especially the EP-2350 FX-MIC.
+                Its not perfect, but I think it ended up looking cool, and hey, boxes are easy to model.
+            </p>
+        </div>
+
+        <div class="flexsectioninvis" style="flex: 2; text-align: center;">
+            <img class="imgshadow" src="assets/camera/fxmic.png" style="width: 80%;">
+        </div>
+
+    </div>
+
+
+    <div class ="flexbox">
+    
+        <div class="flexsection" style="flex: 3; text-align: left;">
+            <p>
+                At the same time, I was working on the computer hardware, and its UI.
+                I made the UI in pygame, trying to keep the UI simple and clean looking, maybe it needs a bit more TE-ifying still?
+            </p>
+
+            <p>Main tab</p>
+            <ul>
+                <li>Timer settings (top)</li>
+                <li>Zoom toggle (bottom-left)</li>
+                <li>Shutter speed & ISO settings (bottom)</li>
+                <li>View last photo button (bottom-right)</li>
+            </ul>
+
+            <p>Gallery tab</p>
+            <ul>
+                <li>Thumbnails with cache to improve loading</li>
+                <li>Pages system</li>
+                <li>Image viewing with zoom</li>
+            </ul>
+
+            <p>Config tab</p>
+            <ul>
+                <li>CPU, RAM, Storage stats</li>
+                <li>Buttons for managing the USB and cache</li>
+                <li>Jetpack Joyride minigame</li>
+            </ul>
+        </div>
+
+        <div class="flexsection" style="flex: 2; text-align: center;">
+            <img class="imgshadow" src="assets/camera/ui1.png" style="width: 100%;">
+            <p> </p>
+            <img class="imgshadow" src="assets/camera/ui2.png" style="width: 100%;">
+            <p> </p>
+            <img class="imgshadow" src="assets/camera/ui3.png" style="width: 100%;">
+        </div>
+
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                I finalized the model, and was able to fit everything with very little useless space inside the case.
+                Check out this awesome exploded view! (made in blender cuz Solidworks for makers sucks but I'm not gonna get into that right now)
+            </p>
+            <p>
+                The final camera uses a keyboard switch for the shutter, wired to the available pins on the PI's GPIO pins.
+                The power is piped from the top USB-C port down to the PI's micro-USB port using a breakout board, and the right angle micro USB adapter, cut down with an X-ACTo knife to be as slim as possible.
+                The largest waste of space is the gap between the screen and PI, as the screen has to leave room for the USB and Ethernet ports.
+            </p>
+        </div>
+    </div>
+    
+    <div class ="flexbox">
+    
+        <div class="flexsectioninvis" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/front.png" style="width: 80%;">
+        </div>
+
+        <div class="flexsectioninvis" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/back.png" style="width: 80%;">
+        </div>
+    
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsectioninvis" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/assembly.png" style="width: 100%;">
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                Here is the assembled model, and the first few pictures taken with it.
+            </p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/finished.png" style="width: 100%;">
+            <p>The camera uses off the sheld CCTV lenses for its C/CS mount. The battery is mounted on top via the cold foot.</p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/first.jpg" style="width: 100%;">
+            <p>The first actual photo (that wasn't an indoor software test).</p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/lucy.jpg" style="width: 100%;">
+            <p>The best photo so far, my roomate's cat, Lucy.</p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/figurines.jpg" style="width: 100%;">
+        </div>
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/figurinesback.png" style="width: 100%;">
+            <p>This photo of Boimler and Mariner was taken from around 3 meters away with the giant lens and a Cannon FD Adapter.</p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                I am really happy with how the camera came out, but there were some concessions.
+                Initially I was disappointed that I couldn't fit a battery inside the camera, but realistically, being able to use almost any USB-C power bank is really quite convenient.
+                My biggest issues with the camera are generally around processing speed.
+                The PI takes around a minute to boot into the camera UI, which was a bit surprising, but perhaps a newer PI could improve on that.
+                The camera also cant send enough data through the GPIO pins into the screen, so the refresh rate is pretty terrible, less than 10 hz.
+            </p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                So whats the cost?
+            </p>
+            <p>
+                Normally I'd take the cost of all goods purchased for this kind of thing but alot of the multi order things are very re-useable, such as the screws and usb adapters.
+            </p>
+            <p>
+                I'm pretty happy with the total cost, its pretty easy to make one of these for less than $200 of parts, and I had a ton of these parts already from previous projects!
+            </p>
+
+        </div>
+
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <h2>TE CAMERA BOM</h2>
+            <table>
+                <tr>
+                    <td>ITEM</td>
+                    <td>COST</td>
+                </tr>
+                <tr>
+                    <td>Raspberry PI 3B</td>
+                    <td>$30</td>
+                </tr>
+                <tr>
+                    <td>HQ Camera Module</td>
+                    <td>$52</td>
+                </tr>
+                <tr>
+                    <td>3.5" TFT LCD</td>
+                    <td>$16</td>
+                </tr>
+                <tr>
+                    <td>20mm DC Fan</td>
+                    <td>$5</td>
+                </tr>
+                <tr>
+                    <td>USB Right Angle Adapter</td>
+                    <td>$4</td>
+                </tr>
+                <tr>
+                    <td>Cold Foot</td>
+                    <td>$5</td>
+                </tr>
+                <tr>
+                    <td>100mm 15 pin Ribbon Cable</td>
+                    <td>$3</td>
+                </tr>
+                <tr>
+                    <td>Micro USB Right Angle Wire</td>
+                    <td>$3</td>
+                </tr>
+                <tr>
+                    <td>Keyboard Switch</td>
+                    <td>$1</td>
+                </tr>
+                <tr>
+                    <td>M2.5 x 8mm Low Profile Screws</td>
+                    <td>$3</td>
+                </tr>
+                <tr>
+                    <td>M3 x 4mm Screws</td>
+                    <td>$1</td>
+                </tr>
+                <tr>
+                    <td>Power Bank</td>
+                    <td>$10</td>
+                </tr>
+                <tr>
+                    <td>USB C Cable</td>
+                    <td>$4</td>
+                </tr>
+                <tr>
+                    <td>25mm F1.4 CCTV Lens, C Mount</td>
+                    <td>$30</td>
+                </tr>
+                <tr>
+                    <td>Micro Center USB stick</td>
+                    <td>$10</td>
+                </tr>
+                <tr>
+                    <td>PETG Filament</td>
+                    <td>$10</td>
+                </tr>
+                <tr>
+                    <td>USB C Breakout</td>
+                    <td>$2</td>
+                </tr>
+                <tr>
+                    <td>TOTAL</td>
+                    <td>$189</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: center;">
+            <img class="imgshadow" src="assets/camera/game.gif" style="width: 482px;">
+            <p>The shutter button controls the jetpack!</p>
+        </div>
+    </div>
+
+    <div class ="flexbox">
+        <div class="flexsection" style="flex: 1; text-align: left;">
+            <p>
+                I would like to publish these files at some point, but I'd need to fix some things in the model and polish the UI.
+                I would also have to go back into the PI and document the setup on the Raspbian side, which I did not do since there was a lot of trial and error, sigh.
+            </p>
+            <p>
+                Thanks for reading!
+            </p>
+        </div>
+    </div>
+
+
+
+
+</div>

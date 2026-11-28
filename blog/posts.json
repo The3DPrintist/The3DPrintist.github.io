@@ -1,10 +1,7 @@
 {
   "posts": [
-    {"id": "blog", "title": "Blog? (revised)", "date": "11/27/2026", "img":"blog/bloghtml.png", "desc":"I was inspired by Rae's blog posts (on rae.wtf) to replicate that system and put it here as well!"},
-    {"id": "diorarelease", "title": "Diora has released!", "date": "12/15/2025", "link":"https://dioragame.com/", "desc":"My game, Diora, has released for the Panic Playdate!"}
+    {"id": "camera", "title": "TE Camera", "date": "11/28/2026", "img":"camera/finished.png", "desc":"I needed to make something that kept me from buying a DSLR."},
+    {"id": "blog", "title": "Blog? (revised)", "date": "11/27/2026", "img":"blog/bloghtml.png", "desc":"I was inspired by Rae's blog posts to make a fully static blog system."},
+    {"id": "diorarelease", "title": "Diora has released!", "date": "12/15/2025", "img":"diorarelease/diora.png", "link":"https://dioragame.com/", "desc":"My game, Diora, has released for the Panic Playdate!"}
   ]
 }
-
-
-
-

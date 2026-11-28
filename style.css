@@ -228,6 +228,15 @@ textarea{
     background-color: #121212;
 }
 
+table, th, td {
+    border: 1px solid #1e1e1e;
+    padding: 0.25rem;
+    min-width: 64px;
+    background-color: #121212;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
 
 select{
     border-width: 0px;

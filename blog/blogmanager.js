@@ -51,6 +51,8 @@ function populateLogContent(id) {
 //populate with list of logs by pulling the list from the json
 function populateBlogList(){
 
+    let postperrow = 2
+
     getBlogList()
     .then((posts) => {
         console.log(posts)
@@ -63,12 +65,21 @@ function populateBlogList(){
 
         for (const key in posts){
             let post = posts[key];
-            let card = createLargePostCard(post);
+            let card = createPostCard(post);
             postRow.append(card);
 
-            postRow = document.createElement("div");
-            postRow.className = "flexbox";
-            postsContainer.append(postRow);
+            if(postRow.childElementCount >= postperrow){
+                postRow = document.createElement("div");
+                postRow.className = "flexbox";
+                postsContainer.append(postRow);
+            }
+        }
+
+        if(postRow.childElementCount != 0){
+            while(postRow.childElementCount < postperrow){
+                let card = createPostCard(null);
+                postRow.append(card);
+            }
         }
 
 
